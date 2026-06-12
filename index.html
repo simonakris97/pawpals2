@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PawPals - Find your PawPal</title>
+  <meta
+    name="description"
+    content="PawPals connects seniors with friendly local dogs for walks, visits, and companionship."
+  />
+
+  <script>
+    document.documentElement.classList.add("js");
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#hero">Skip to content</a>
+
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="#hero">
+        <span class="brand__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <ellipse cx="12" cy="16" rx="4.6" ry="3.8" />
+            <circle cx="6.5" cy="10.5" r="1.9" />
+            <circle cx="10" cy="7.5" r="1.9" />
+            <circle cx="14" cy="7.5" r="1.9" />
+            <circle cx="17.5" cy="10.5" r="1.9" />
+          </svg>
+        </span>
+        <span class="brand__name">PawPals</span>
+      </a>
+
+      <button
+        class="nav__toggle"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span></span>
+      </button>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__links">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#how">How It Works</a></li>
+          <li><a href="#trust">Trust &amp; Safety</a></li>
+          <li><a href="#seniors">For Seniors</a></li>
+          <li><a href="#owners">For Dog Owners</a></li>
+          <li><a href="#support">Support</a></li>
+        </ul>
+        <a class="nav__signin" href="login.html">Sign in</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===================== HERO (full-bleed) ===================== -->
+    <section id="hero" class="hero">
+      <div class="hero__bg">
+        <img
+          src="assets/hero.jpg"
+          alt="A senior woman sitting beside her golden retriever in a bright, minimal living room"
+          width="2200"
+          height="1030"
+        />
+      </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title" data-hero style="--d: 0.05s">Find your PawPal</h1>
+          <p class="hero__tagline" data-hero style="--d: 0.13s">
+            More walks. More smiles. More connection.
+          </p>
+          <p class="hero__body" data-hero style="--d: 0.21s">
+            PawPals connects seniors with friendly local dogs,<br />
+            creating meaningful walks, visits, and moments<br />
+            of companionship.
+          </p>
+          <a class="btn btn--primary" href="signup.html" data-hero style="--d: 0.29s">
+            Start Your Journey
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section id="about" class="about">
+      <div class="about__inner">
+        <p class="eyebrow" data-reveal>About PawPals</p>
+        <h2 class="about__title" data-reveal style="--d: 0.05s">
+          A community built around companionship,<br />care, and trust.
+        </h2>
+        <p class="about__body" data-reveal style="--d: 0.1s">
+          PawPals was created by students to address two everyday challenges:
+          many seniors miss regular companionship, while many dog owners need
+          flexible and trustworthy support for their pets. Our platform brings
+          them together through safe, meaningful walks and visits.
+        </p>
+        <a class="btn btn--primary" href="#how" data-reveal style="--d: 0.15s">
+          How it works
+        </a>
+      </div>
+    </section>
+
+    <!-- ===================== HOW IT WORKS (unified) ===================== -->
+    <section id="how" class="how">
+      <h2 class="how__title" data-reveal>How It Works</h2>
+      <p class="how__intro" data-reveal style="--d: 0.05s">
+        From sign-up to companionship in four simple steps - profiles,
+        verification, matching, and a first trial meeting.
+      </p>
+
+      <img
+        class="how__image"
+        src="assets/how-it-works.png"
+        alt="Four steps: 01 Create your profile - seniors and dog owners sign up and share their preferences, location, availability, and needs. 02 Complete safety checks - profiles are reviewed, dogs are screened, and both sides agree to PawPals' safety rules. 03 Get matched - PawPals suggests suitable matches based on location, availability, dog temperament, and activity preferences. 04 Meet and connect - start with a safe trial walk or visit, then continue with regular companionship if both sides are happy."
+        data-reveal
+        width="2000"
+        height="752"
+      />
+
+      <a class="btn btn--primary" href="signup.html" data-reveal>Start Your Journey</a>
+    </section>
+
+    <!-- ===================== TRUST & SAFETY ===================== -->
+    <section id="trust" class="content-section content-section--cream content-section--center">
+      <div class="content-section__inner">
+        <h2 class="section-title" data-reveal>Safety is built into every match</h2>
+        <p class="section-lead" data-reveal style="--d: 0.05s">
+          Every connection on PawPals is protected by layered checks so seniors
+          and dog owners can meet with confidence.
+        </p>
+
+        <div class="cards cards--wide2">
+          <article class="card" data-reveal style="--d: 0s">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M8 12.5l2.5 2.5 5-5.5" />
+              </svg>
+            </span>
+            <h3 class="card__title">Verified profiles</h3>
+            <p class="card__text">
+              Identity and contact details are confirmed before anyone is matched.
+            </p>
+          </article>
+
+          <article class="card" data-reveal style="--d: 0.08s">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l7 2.5v5c0 4.7-3 8.2-7 9.5-4-1.3-7-4.8-7-9.5v-5z" />
+                <path d="M9 12l2 2 4-4.5" />
+              </svg>
+            </span>
+            <h3 class="card__title">Background screening</h3>
+            <p class="card__text">
+              Both sides are screened and must accept our community safety rules.
+            </p>
+          </article>
+
+          <article class="card" data-reveal style="--d: 0.16s">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="9" r="3" />
+                <path d="M3.5 19c0-3 2.5-5 5.5-5s5.5 2 5.5 5" />
+                <path d="M16 7a3 3 0 010 6" />
+                <path d="M15.5 14.2c2.6.3 4.5 2.2 4.5 4.8" />
+              </svg>
+            </span>
+            <h3 class="card__title">Safe first meetings</h3>
+            <p class="card__text">
+              Every match starts with a supervised trial walk in a public place.
+            </p>
+          </article>
+
+          <article class="card" data-reveal style="--d: 0.24s">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 5h16v11H9l-4 3v-3H4z" />
+                <path d="M8 9h8M8 12.5h5" />
+              </svg>
+            </span>
+            <h3 class="card__title">Ongoing support</h3>
+            <p class="card__text">
+              Report a concern any time and our team will step in to help.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FOR SENIORS ===================== -->
+    <section id="seniors" class="content-section content-section--green">
+      <div class="content-section__inner split">
+        <div class="split__text" data-reveal>
+          <p class="eyebrow">For Seniors</p>
+          <h2 class="section-title">Companionship at your own pace</h2>
+          <p class="section-lead">
+            Enjoy regular visits and gentle walks with a friendly local dog - no
+            ownership, no vet bills, just company on your schedule.
+          </p>
+          <a class="btn btn--primary" href="signup.html#senior">Join as a senior</a>
+        </div>
+        <div class="split__media" data-reveal style="--d: 0.1s">
+          <img
+            src="assets/seniors.jpg"
+            alt="A senior woman relaxing on a sofa at home with a dog resting beside her"
+            width="1100"
+            height="733"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FOR DOG OWNERS ===================== -->
+    <section id="owners" class="content-section content-section--cream">
+      <div class="content-section__inner split split--reverse">
+        <div class="split__text" data-reveal>
+          <p class="eyebrow">For Dog Owners</p>
+          <h2 class="section-title">Trusted help when your dog needs it</h2>
+          <p class="section-lead">
+            Match with caring, verified locals who give your dog extra walks and
+            attention while building a meaningful connection.
+          </p>
+          <a class="btn btn--primary" href="signup.html#owner">Join as an owner</a>
+        </div>
+        <div class="split__media" data-reveal style="--d: 0.1s">
+          <img
+            src="assets/owners.jpg"
+            alt="A dog owner sitting on a couch affectionately holding two dogs"
+            width="1100"
+            height="733"
+          />
+        </div>
+      </div>
+
+      <div class="content-section__inner pricing">
+        <h3 class="pricing__title" data-reveal>Pricing &amp; Subscription</h3>
+        <div class="plans">
+          <article class="plan" data-reveal style="--d: 0s">
+            <h4 class="plan__name">Free Plan</h4>
+            <p class="plan__price">€0</p>
+            <ul class="plan__list">
+              <li>Create a dog profile</li>
+              <li>View limited matches</li>
+              <li>Send 1 match request</li>
+            </ul>
+          </article>
+
+          <article class="plan plan--featured" data-reveal style="--d: 0.1s">
+            <span class="plan__badge">Most popular</span>
+            <h4 class="plan__name">PawPals Plus</h4>
+            <p class="plan__price">€9.99<span>/month</span></p>
+            <ul class="plan__list">
+              <li>Unlimited match requests</li>
+              <li>In-app messaging</li>
+              <li>Scheduling walks &amp; visits</li>
+              <li>Reviews and match history</li>
+            </ul>
+          </article>
+
+          <article class="plan" data-reveal style="--d: 0.2s">
+            <h4 class="plan__name">Trial Match</h4>
+            <p class="plan__price">€4.99<span> one-time</span></p>
+            <ul class="plan__list">
+              <li>Try one first walk or visit before subscribing</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SUPPORT ===================== -->
+    <section id="support" class="content-section content-section--green content-section--center">
+      <div class="content-section__inner">
+        <p class="eyebrow" data-reveal>Support</p>
+        <h2 class="section-title" data-reveal style="--d: 0.05s">We're here to help</h2>
+        <p class="section-lead" data-reveal style="--d: 0.1s">
+          Questions before you start, or help with an existing match? Reach us
+          any way you like.
+        </p>
+
+        <div class="cards">
+          <article class="card" data-reveal style="--d: 0s">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 4h11a2 2 0 012 2v14H7a2 2 0 01-2-2z" />
+                <path d="M5 18a2 2 0 012-2h11" />
+              </svg>
+            </span>
+            <h3 class="card__title">Help Center</h3>
+            <p class="card__text">Browse guides and answers to common questions.</p>
+          </article>
+
+          <article class="card" data-reveal style="--d: 0.08s">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="M4 7l8 6 8-6" />
+              </svg>
+            </span>
+            <h3 class="card__title">Contact us</h3>
+            <p class="card__text">Email our team and hear back within one business day.</p>
+          </article>
+
+          <article class="card" data-reveal style="--d: 0.16s">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M9.5 9.5a2.5 2.5 0 014.6 1.3c0 1.7-2 2.1-2 3.7" />
+                <circle cx="12" cy="17" r="0.7" fill="currentColor" stroke="none" />
+              </svg>
+            </span>
+            <h3 class="card__title">FAQ</h3>
+            <p class="card__text">Quick answers about matching, safety, and pricing.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MARQUEE (running text) ===================== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span class="marquee__item">More walks</span><span class="marquee__sep">🐾</span>
+        <span class="marquee__item">More smiles</span><span class="marquee__sep">🐾</span>
+        <span class="marquee__item">More connection</span><span class="marquee__sep">🐾</span>
+        <span class="marquee__item">Trusted local matches</span><span class="marquee__sep">🐾</span>
+        <span class="marquee__item">Safe meetings</span><span class="marquee__sep">🐾</span>
+        <span class="marquee__item">Real companionship</span><span class="marquee__sep">🐾</span>
+        <!-- duplicate set for a seamless loop -->
+        <span class="marquee__item">More walks</span><span class="marquee__sep">🐾</span>
+        <span class="marquee__item">More smiles</span><span class="marquee__sep">🐾</span>
+        <span class="marquee__item">More connection</span><span class="marquee__sep">🐾</span>
+        <span class="marquee__item">Trusted local matches</span><span class="marquee__sep">🐾</span>
+        <span class="marquee__item">Safe meetings</span><span class="marquee__sep">🐾</span>
+        <span class="marquee__item">Real companionship</span><span class="marquee__sep">🐾</span>
+      </div>
+    </div>
+
+    <!-- ===================== CTA + GALLERY ===================== -->
+    <section id="signin" class="cta">
+      <div class="cta__inner">
+        <h2 class="cta__title" data-reveal>Ready to find your PawPal?</h2>
+        <p class="section-lead" data-reveal style="--d: 0.05s">
+          Create an account in minutes, or sign in to pick up where you left off.
+        </p>
+        <div class="cta__actions" data-reveal style="--d: 0.1s">
+          <a class="btn btn--primary" href="signup.html">Create account</a>
+          <a class="btn btn--outline" href="login.html">Log in</a>
+        </div>
+      </div>
+
+      <img
+        class="gallery-image"
+        src="assets/gallery.jpg"
+        alt="A collage of seniors enjoying time with their dogs - petting, walking, and relaxing together"
+        data-reveal
+        style="--d: 0.15s"
+        width="2000"
+        height="994"
+      />
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="#hero">
+          <span class="brand__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <ellipse cx="12" cy="16" rx="4.6" ry="3.8" />
+              <circle cx="6.5" cy="10.5" r="1.9" />
+              <circle cx="10" cy="7.5" r="1.9" />
+              <circle cx="14" cy="7.5" r="1.9" />
+              <circle cx="17.5" cy="10.5" r="1.9" />
+            </svg>
+          </span>
+          <span class="brand__name">PawPals</span>
+        </a>
+        <p class="footer__tagline">
+          More walks. More smiles. More connection - bringing seniors and dogs together.
+        </p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Company</h4>
+        <a href="#about">About Us</a>
+        <a href="#how">How It Works</a>
+        <a href="#trust">Trust &amp; Safety</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>For You</h4>
+        <a href="#seniors">For Seniors</a>
+        <a href="#owners">For Dog Owners</a>
+        <a href="login.html">Sign in</a>
+        <a href="profile.html">Example profiles</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Support</h4>
+        <a href="#support">Help Center</a>
+        <a href="#support">Contact us</a>
+        <a href="#support">FAQ</a>
+      </div>
+    </div>
+
+    <div class="footer__bar">
+      <p>&copy; 2026 PawPals. Built for companionship.</p>
+      <p>Photos via Pexels. Demo project - not a real service.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

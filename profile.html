@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profiles - PawPals</title>
+  <meta name="description" content="Example PawPals member profiles - a senior and a dog owner." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="index.html">
+        <span class="brand__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <ellipse cx="12" cy="16" rx="4.6" ry="3.8" />
+            <circle cx="6.5" cy="10.5" r="1.9" />
+            <circle cx="10" cy="7.5" r="1.9" />
+            <circle cx="14" cy="7.5" r="1.9" />
+            <circle cx="17.5" cy="10.5" r="1.9" />
+          </svg>
+        </span>
+        <span class="brand__name">PawPals</span>
+      </a>
+      <a class="nav__signin nav__end" href="index.html">Log out</a>
+    </nav>
+  </header>
+
+  <div class="back-bar">
+    <a class="back-link" href="index.html">Back to home</a>
+  </div>
+
+  <main>
+    <div class="profile-head">
+      <p class="eyebrow">Your Profile</p>
+      <h1 class="section-title">This is how your PawPals profile looks</h1>
+      <p class="section-lead" style="margin: 0 auto">
+        Example profiles showing what members see after signing in.
+      </p>
+    </div>
+
+    <div class="profiles">
+      <!-- Senior profile -->
+      <article class="profile-card">
+        <div class="profile-card__head">
+          <div class="profile-card__photo" aria-hidden="true">SM</div>
+          <div>
+            <h2 class="profile-card__name">
+              Susan Miller <span class="verif">✓ Verified</span>
+            </h2>
+            <p class="profile-card__loc">📍 Amsterdam, Netherlands</p>
+            <p class="rating">★★★★★ <span>(12 reviews)</span></p>
+          </div>
+        </div>
+
+        <dl class="profile-meta">
+          <div><dt>Member type</dt><dd>Senior</dd></div>
+          <div><dt>Availability</dt><dd>Weekday mornings &amp; weekends</dd></div>
+          <div><dt>Looking for</dt><dd>Gentle walks &amp; friendly visits</dd></div>
+          <div><dt>Member since</dt><dd>March 2025</dd></div>
+        </dl>
+
+        <div>
+          <p class="profile-sub">Preferences</p>
+          <div class="chips">
+            <span class="chip">Walks</span>
+            <span class="chip">Visits</span>
+            <span class="chip">Calm dogs</span>
+            <span class="chip">Small &amp; medium</span>
+            <span class="chip">Mornings</span>
+          </div>
+        </div>
+
+        <div class="profile-reviews">
+          <p class="profile-sub">Reviews</p>
+          <blockquote>
+            “Susan is wonderful with Bailey - always punctual and so kind.”
+            <cite>- Robert, dog owner</cite>
+          </blockquote>
+          <blockquote>
+            “A real joy to visit each week. Highly recommend.”
+            <cite>- Sarah, volunteer</cite>
+          </blockquote>
+        </div>
+      </article>
+
+      <!-- Dog owner profile -->
+      <article class="profile-card">
+        <div class="profile-card__head">
+          <div class="profile-card__photo" aria-hidden="true">RJ</div>
+          <div>
+            <h2 class="profile-card__name">
+              Robert Johnson <span class="verif">✓ Verified</span>
+              <span class="badge-soft">🐾 Senior-Friendly: pending</span>
+            </h2>
+            <p class="profile-card__loc">📍 Rotterdam, Netherlands</p>
+            <p class="rating">★★★★☆ <span>(8 reviews)</span></p>
+          </div>
+        </div>
+
+        <dl class="profile-meta">
+          <div><dt>Member type</dt><dd>Dog Owner</dd></div>
+          <div><dt>Dog</dt><dd>Bailey · Golden Retriever (Medium)</dd></div>
+          <div><dt>Temperament</dt><dd>Calm, friendly, gentle</dd></div>
+          <div><dt>Needed support</dt><dd>Daily walks &amp; company</dd></div>
+          <div><dt>Availability</dt><dd>Weekday afternoons</dd></div>
+        </dl>
+
+        <div>
+          <p class="profile-sub">Preferences</p>
+          <div class="chips">
+            <span class="chip">Walks</span>
+            <span class="chip">Companionship</span>
+            <span class="chip">Experienced handlers</span>
+            <span class="chip">Local matches</span>
+          </div>
+        </div>
+
+        <div class="verify-card">
+          <p class="profile-sub">Dog Verification Checklist</p>
+          <ul class="checklist">
+            <li class="is-done">Owner behavior form completed</li>
+            <li class="is-done">Vaccination proof uploaded</li>
+            <li class="is-done">Vet contact added</li>
+            <li class="is-done">Safety rules accepted</li>
+            <li class="is-pending">Trial meeting pending</li>
+            <li class="is-pending">Senior-friendly badge pending</li>
+          </ul>
+          <a class="btn btn--primary" href="verify-dog.html">Start Dog Safety Check</a>
+        </div>
+
+        <div class="profile-reviews">
+          <p class="profile-sub">Reviews</p>
+          <blockquote>
+            “Bailey is a sweetheart and Robert is very communicative. Easy match!”
+            <cite>- Susan, senior</cite>
+          </blockquote>
+          <blockquote>
+            “Lovely dog, well looked after. A pleasure to walk.”
+            <cite>- Tom, walker</cite>
+          </blockquote>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer__bar" style="margin-top: 0; border-top: 0">
+      <p>&copy; 2026 PawPals. Demo project - not a real service.</p>
+      <p><a href="index.html">← Back to home</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

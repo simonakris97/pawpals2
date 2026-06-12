@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dog Owner Dashboard - PawPals</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-dash="owner">
+  <header class="site-header">
+    <nav class="nav" aria-label="Dashboard">
+      <a class="brand" href="index.html">
+        <span class="brand__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <ellipse cx="12" cy="16" rx="4.6" ry="3.8" />
+            <circle cx="6.5" cy="10.5" r="1.9" />
+            <circle cx="10" cy="7.5" r="1.9" />
+            <circle cx="14" cy="7.5" r="1.9" />
+            <circle cx="17.5" cy="10.5" r="1.9" />
+          </svg>
+        </span>
+        <span class="brand__name">PawPals</span>
+      </a>
+      <div class="dash-nav">
+        <button class="dash-tab" data-panel="panel-profile">Profile</button>
+        <button class="dash-tab" data-panel="panel-matches">My Matches</button>
+        <button class="dash-tab is-active" data-panel="panel-available">Available Seniors</button>
+        <button class="dash-tab" data-panel="panel-messages">Messages</button>
+      </div>
+      <a class="nav__signin nav__end" href="index.html">Log out</a>
+    </nav>
+  </header>
+
+  <main class="dash">
+    <div class="dash__inner">
+
+      <!-- ===== PROFILE ===== -->
+      <section id="panel-profile" class="panel is-hidden">
+        <h1 class="panel__title">Your profile</h1>
+        <p class="panel__sub">How seniors and the PawPals team see you.</p>
+
+        <div class="dash-grid">
+          <article class="profile-card">
+            <div class="profile-card__head">
+              <div class="profile-card__photo" aria-hidden="true">RJ</div>
+              <div>
+                <h2 class="profile-card__name">
+                  <span data-field="name">Robert Johnson</span>
+                  <span class="verif">✓ Verified</span>
+                </h2>
+                <p class="profile-card__loc">📍 <span data-field="location">Amsterdam, Netherlands</span></p>
+                <p class="rating">★★★★☆ <span>(8 reviews)</span></p>
+              </div>
+            </div>
+            <dl class="profile-meta">
+              <div><dt>Member type</dt><dd>Dog Owner</dd></div>
+              <div><dt>Availability</dt><dd data-field="availability">Weekday afternoons</dd></div>
+              <div><dt>Member since</dt><dd>Feb 2025</dd></div>
+            </dl>
+            <div>
+              <p class="profile-sub">Preferences</p>
+              <div class="chips">
+                <span class="chip">Walks</span>
+                <span class="chip">Companionship</span>
+                <span class="chip">Local matches</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="profile-card">
+            <div class="profile-card__head">
+              <div class="profile-card__photo" aria-hidden="true">🐕</div>
+              <div>
+                <h2 class="profile-card__name">
+                  <span data-field="dog_name">Bailey</span>
+                  <span class="badge-soft">🐾 Senior-Friendly: pending</span>
+                </h2>
+                <p class="profile-card__loc"><span data-field="dog_breed">Golden Retriever · Medium</span></p>
+              </div>
+            </div>
+            <dl class="profile-meta">
+              <div><dt>Age</dt><dd>4 years</dd></div>
+              <div><dt>Temperament</dt><dd data-field="dog_temperament">Calm, friendly, gentle</dd></div>
+              <div><dt>Needed support</dt><dd data-field="support">Daily walks &amp; company</dd></div>
+            </dl>
+          </article>
+
+          <article class="profile-card span-2">
+            <p class="profile-sub">Dog Verification Checklist</p>
+            <ul class="checklist">
+              <li class="is-done">Owner behavior form completed</li>
+              <li class="is-done">Vaccination proof uploaded</li>
+              <li class="is-done">Vet contact added</li>
+              <li class="is-done">Safety rules accepted</li>
+              <li class="is-pending">Trial meeting pending</li>
+              <li class="is-pending">Senior-friendly badge pending</li>
+            </ul>
+            <a class="btn btn--primary" href="verify-dog.html">Start Dog Safety Check</a>
+          </article>
+
+          <article class="profile-card span-2">
+            <p class="profile-sub">Subscription</p>
+            <div class="plans">
+              <label class="plan plan-select">
+                <input type="radio" name="plan" />
+                <h4 class="plan__name">Free Plan</h4>
+                <p class="plan__price">€0</p>
+                <ul class="plan__list">
+                  <li>Create a dog profile</li>
+                  <li>View limited matches</li>
+                  <li>Send 1 match request</li>
+                </ul>
+              </label>
+              <label class="plan plan-select plan--featured">
+                <span class="plan__badge">Current plan</span>
+                <input type="radio" name="plan" checked />
+                <h4 class="plan__name">PawPals Plus</h4>
+                <p class="plan__price">€9.99<span>/month</span></p>
+                <ul class="plan__list">
+                  <li>Unlimited match requests</li>
+                  <li>In-app messaging</li>
+                  <li>Scheduling walks &amp; visits</li>
+                  <li>Reviews and match history</li>
+                </ul>
+              </label>
+              <label class="plan plan-select">
+                <input type="radio" name="plan" />
+                <h4 class="plan__name">Trial Match</h4>
+                <p class="plan__price">€4.99<span> one-time</span></p>
+                <ul class="plan__list">
+                  <li>Try one first walk or visit before subscribing</li>
+                </ul>
+              </label>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== MY MATCHES ===== -->
+      <section id="panel-matches" class="panel is-hidden">
+        <h1 class="panel__title">My matches</h1>
+        <p class="panel__sub">Your appointments and match status.</p>
+
+        <div class="panel-block">
+          <h2>Upcoming appointments</h2>
+          <div class="appt">
+            <div class="appt__main">
+              <span class="appt__when">Sat 14 Jun · 10:30</span>
+              <span class="appt__meta">Trial walk with Susan Miller · Vondelpark</span>
+            </div>
+            <span class="status status--confirmed">Confirmed</span>
+          </div>
+          <div class="appt">
+            <div class="appt__main">
+              <span class="appt__when">Tue 17 Jun · 15:00</span>
+              <span class="appt__meta">Visit with Linda Davis · pending location</span>
+            </div>
+            <span class="status status--pending">Pending</span>
+          </div>
+        </div>
+
+        <div class="panel-block">
+          <h2>Past appointments</h2>
+          <div class="appt">
+            <div class="appt__main">
+              <span class="appt__when">Sat 7 Jun · 11:00</span>
+              <span class="appt__meta">Walk with Susan Miller · Vondelpark</span>
+            </div>
+            <span class="status status--done">Completed</span>
+          </div>
+        </div>
+
+        <div class="panel-block">
+          <h2>Match status</h2>
+          <div class="appt">
+            <div class="appt__main">
+              <span class="appt__when">Susan Miller</span>
+              <span class="appt__meta">Active match · 3 walks completed</span>
+            </div>
+            <span class="status status--confirmed">Active</span>
+          </div>
+          <div class="appt">
+            <div class="appt__main">
+              <span class="appt__when">Linda Davis</span>
+              <span class="appt__meta">Awaiting trial meeting</span>
+            </div>
+            <span class="status status--pending">Pending</span>
+          </div>
+        </div>
+
+        <button class="btn btn--primary" data-goto="panel-messages">Open messages</button>
+      </section>
+
+      <!-- ===== AVAILABLE SENIORS (main) ===== -->
+      <section id="panel-available" class="panel">
+        <h1 class="panel__title">Available seniors</h1>
+        <p class="panel__sub">Seniors near you looking for a friendly dog companion.</p>
+
+        <div class="listing">
+          <article class="listing-card">
+            <div class="listing-card__photo" aria-hidden="true">SM</div>
+            <h3 class="listing-card__name">Susan Miller <span class="verif">✓ Verified</span></h3>
+            <dl class="listing-meta">
+              <div><dt>Age</dt><dd>74</dd></div>
+              <div><dt>Location</dt><dd>Amsterdam</dd></div>
+              <div><dt>Availability</dt><dd>Weekday mornings</dd></div>
+              <div><dt>Preferred</dt><dd>Walks</dd></div>
+            </dl>
+            <button class="btn btn--primary request-btn" type="button">Request Match</button>
+          </article>
+
+          <article class="listing-card">
+            <div class="listing-card__photo" aria-hidden="true">LD</div>
+            <h3 class="listing-card__name">Linda Davis <span class="verif">✓ Verified</span></h3>
+            <dl class="listing-meta">
+              <div><dt>Age</dt><dd>68</dd></div>
+              <div><dt>Location</dt><dd>Amsterdam</dd></div>
+              <div><dt>Availability</dt><dd>Afternoons</dd></div>
+              <div><dt>Preferred</dt><dd>Visits</dd></div>
+            </dl>
+            <button class="btn btn--primary request-btn" type="button">Request Match</button>
+          </article>
+
+          <article class="listing-card">
+            <div class="listing-card__photo" aria-hidden="true">JW</div>
+            <h3 class="listing-card__name">James Wilson <span class="verif">✓ Verified</span></h3>
+            <dl class="listing-meta">
+              <div><dt>Age</dt><dd>81</dd></div>
+              <div><dt>Location</dt><dd>Utrecht</dd></div>
+              <div><dt>Availability</dt><dd>Weekends</dd></div>
+              <div><dt>Preferred</dt><dd>Sitting</dd></div>
+            </dl>
+            <button class="btn btn--primary request-btn" type="button">Request Match</button>
+          </article>
+
+          <article class="listing-card">
+            <div class="listing-card__photo" aria-hidden="true">PB</div>
+            <h3 class="listing-card__name">Patricia Brown <span class="verif">✓ Verified</span></h3>
+            <dl class="listing-meta">
+              <div><dt>Age</dt><dd>77</dd></div>
+              <div><dt>Location</dt><dd>Amsterdam</dd></div>
+              <div><dt>Availability</dt><dd>Mornings</dd></div>
+              <div><dt>Preferred</dt><dd>Walks</dd></div>
+            </dl>
+            <button class="btn btn--primary request-btn" type="button">Request Match</button>
+          </article>
+
+          <article class="listing-card">
+            <div class="listing-card__photo" aria-hidden="true">WM</div>
+            <h3 class="listing-card__name">William Moore <span class="verif">✓ Verified</span></h3>
+            <dl class="listing-meta">
+              <div><dt>Age</dt><dd>79</dd></div>
+              <div><dt>Location</dt><dd>Amsterdam</dd></div>
+              <div><dt>Availability</dt><dd>Weekends</dd></div>
+              <div><dt>Preferred</dt><dd>Visits</dd></div>
+            </dl>
+            <button class="btn btn--primary request-btn" type="button">Request Match</button>
+          </article>
+
+          <article class="listing-card">
+            <div class="listing-card__photo" aria-hidden="true">BT</div>
+            <h3 class="listing-card__name">Barbara Taylor <span class="verif">✓ Verified</span></h3>
+            <dl class="listing-meta">
+              <div><dt>Age</dt><dd>71</dd></div>
+              <div><dt>Location</dt><dd>Amsterdam</dd></div>
+              <div><dt>Availability</dt><dd>Afternoons</dd></div>
+              <div><dt>Preferred</dt><dd>Walks</dd></div>
+            </dl>
+            <button class="btn btn--primary request-btn" type="button">Request Match</button>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== MESSAGES ===== -->
+      <section id="panel-messages" class="panel is-hidden">
+        <h1 class="panel__title">Messages</h1>
+        <p class="panel__sub">Conversations with your matches.</p>
+        <div class="messages-list">
+          <div class="msg">
+            <div class="msg__avatar" aria-hidden="true">SM</div>
+            <div class="msg__body">
+              <p class="msg__name">Susan Miller</p>
+              <p class="msg__snippet">See you Saturday at the park - Bailey can't wait!</p>
+            </div>
+            <span class="msg__time">2h</span>
+          </div>
+          <div class="msg">
+            <div class="msg__avatar" aria-hidden="true">LD</div>
+            <div class="msg__body">
+              <p class="msg__name">Linda Davis</p>
+              <p class="msg__snippet">Could we do an afternoon visit instead?</p>
+            </div>
+            <span class="msg__time">1d</span>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer__bar" style="margin-top: 0; border-top: 0">
+      <p>&copy; 2026 PawPals. Demo project - not a real service.</p>
+      <p><a href="index.html">← Back to home</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dog Safety Screening - PawPals</title>
+  <meta name="description" content="PawPals dog safety verification: behavior assessment, documents, safety rules, trial meeting, and the Senior-Friendly Dog badge." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="index.html">
+        <span class="brand__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <ellipse cx="12" cy="16" rx="4.6" ry="3.8" />
+            <circle cx="6.5" cy="10.5" r="1.9" />
+            <circle cx="10" cy="7.5" r="1.9" />
+            <circle cx="14" cy="7.5" r="1.9" />
+            <circle cx="17.5" cy="10.5" r="1.9" />
+          </svg>
+        </span>
+        <span class="brand__name">PawPals</span>
+      </a>
+      <a class="nav__signin nav__end" href="dashboard-owner.html">Back to profile</a>
+    </nav>
+  </header>
+
+  <div class="back-bar">
+    <a class="back-link" href="dashboard-owner.html">Back to profile</a>
+  </div>
+
+  <main class="verify">
+    <div class="verify__inner">
+      <div class="verify__intro">
+        <p class="eyebrow">Dog Safety Screening</p>
+        <h1 class="section-title">Dog Safety Verification</h1>
+        <p class="section-lead" style="margin: 0 auto">
+          A few steps help us confirm a dog is healthy, calm, and suitable for
+          senior companionship.
+        </p>
+      </div>
+
+      <!-- Progress checklist -->
+      <div class="step-card">
+        <p class="step-card__num">Progress</p>
+        <h2>Dog Verification Checklist</h2>
+        <ul class="checklist">
+          <li class="is-pending">Owner behavior form completed</li>
+          <li class="is-pending">Vaccination proof uploaded</li>
+          <li class="is-pending">Vet contact added</li>
+          <li class="is-pending">Safety rules accepted</li>
+          <li class="is-pending">Trial meeting pending</li>
+          <li class="is-pending">Senior-friendly badge pending</li>
+        </ul>
+      </div>
+
+      <form action="dashboard-owner.html">
+        <!-- Step 1 - owner self-assessment -->
+        <div class="step-card">
+          <p class="step-card__num">Step 1</p>
+          <h2>Owner self-assessment</h2>
+          <p class="step-card__desc">
+            Tell us about your dog's behavior. This helps PawPals decide whether
+            the dog is suitable for senior companionship.
+          </p>
+
+          <fieldset>
+            <div class="qrow">
+              <span class="qrow__q">Is your dog friendly with strangers?</span>
+              <span class="yesno">
+                <label><input type="radio" name="q_friendly" value="yes" required /> Yes</label>
+                <label><input type="radio" name="q_friendly" value="no" /> No</label>
+              </span>
+            </div>
+            <div class="qrow">
+              <span class="qrow__q">Is your dog calm around older people?</span>
+              <span class="yesno">
+                <label><input type="radio" name="q_calm" value="yes" required /> Yes</label>
+                <label><input type="radio" name="q_calm" value="no" /> No</label>
+              </span>
+            </div>
+            <div class="qrow">
+              <span class="qrow__q">Does your dog pull strongly on the leash?</span>
+              <span class="yesno">
+                <label><input type="radio" name="q_pull" value="yes" required /> Yes</label>
+                <label><input type="radio" name="q_pull" value="no" /> No</label>
+              </span>
+            </div>
+            <div class="qrow">
+              <span class="qrow__q">Has your dog ever bitten anyone?</span>
+              <span class="yesno">
+                <label><input type="radio" name="q_bitten" value="yes" required /> Yes</label>
+                <label><input type="radio" name="q_bitten" value="no" /> No</label>
+              </span>
+            </div>
+            <div class="qrow">
+              <span class="qrow__q">Can your dog follow basic commands?</span>
+              <span class="yesno">
+                <label><input type="radio" name="q_commands" value="yes" required /> Yes</label>
+                <label><input type="radio" name="q_commands" value="no" /> No</label>
+              </span>
+            </div>
+            <div class="qrow">
+              <span class="qrow__q">Is your dog comfortable being touched?</span>
+              <span class="yesno">
+                <label><input type="radio" name="q_touch" value="yes" required /> Yes</label>
+                <label><input type="radio" name="q_touch" value="no" /> No</label>
+              </span>
+            </div>
+          </fieldset>
+
+          <fieldset style="margin-top: var(--space-md)">
+            <legend class="qrow__q">Is your dog reactive to any of these?</legend>
+            <div class="optgroup">
+              <label><input type="checkbox" name="reactive" value="dogs" /> Other dogs</label>
+              <label><input type="checkbox" name="reactive" value="bikes" /> Bikes</label>
+              <label><input type="checkbox" name="reactive" value="sounds" /> Loud sounds</label>
+              <label><input type="checkbox" name="reactive" value="children" /> Children</label>
+              <label><input type="checkbox" name="reactive" value="none" /> None of these</label>
+            </div>
+          </fieldset>
+
+          <div class="field" style="margin-top: var(--space-md)">
+            <label for="medical">Does your dog have medical needs? (optional)</label>
+            <input id="medical" name="medical" type="text" placeholder="e.g. daily medication, allergies" />
+          </div>
+        </div>
+
+        <!-- Step 2 - required documents -->
+        <div class="step-card">
+          <p class="step-card__num">Step 2</p>
+          <h2>Required documents</h2>
+          <p class="step-card__desc">
+            Upload documents that show your dog is healthy and safe to interact with.
+          </p>
+          <div class="field">
+            <label for="doc-vax">Vaccination proof</label>
+            <input id="doc-vax" name="vaccination" type="file" required />
+          </div>
+          <div class="field" style="margin-top: var(--space-md)">
+            <label for="doc-passport">Pet passport (if relevant)</label>
+            <input id="doc-passport" name="passport" type="file" />
+          </div>
+          <div class="field" style="margin-top: var(--space-md)">
+            <label for="doc-vet">Vet contact information</label>
+            <input id="doc-vet" name="vet" type="text" placeholder="Clinic name &amp; phone" required />
+          </div>
+          <div class="field" style="margin-top: var(--space-md)">
+            <label for="doc-cert">Training certificate (optional)</label>
+            <input id="doc-cert" name="certificate" type="file" />
+          </div>
+        </div>
+
+        <!-- Step 3 - safety rules -->
+        <div class="step-card">
+          <p class="step-card__num">Step 3</p>
+          <h2>Safety rules</h2>
+          <p class="step-card__desc">Please review and accept PawPals' safety rules.</p>
+          <ul class="rules">
+            <li>First meeting always happens in a public place.</li>
+            <li>The dog owner is present for the trial meeting.</li>
+            <li>The senior may bring a family member or caregiver.</li>
+            <li>Keep early visits short (about 15-30 minutes).</li>
+            <li>Complete the PawPals safety checklist after each first meeting.</li>
+          </ul>
+          <label class="accept">
+            <input type="checkbox" name="accept_rules" required />
+            I have read and accept PawPals' safety rules.
+          </label>
+        </div>
+
+        <!-- Step 4 - trial meeting -->
+        <div class="step-card">
+          <p class="step-card__num">Step 4</p>
+          <h2>Trial meeting</h2>
+          <p class="step-card__desc">
+            Before regular visits begin, we arrange a short trial meeting. The
+            match can only continue after a successful trial.
+          </p>
+          <ul class="rules">
+            <li>First meeting in a public place.</li>
+            <li>Dog owner present.</li>
+            <li>Senior may bring a family member / caregiver.</li>
+            <li>Short duration - for example 15-30 minutes.</li>
+            <li>PawPals safety checklist completed afterwards.</li>
+          </ul>
+        </div>
+
+        <!-- Step 5 - reviews -->
+        <div class="step-card">
+          <p class="step-card__num">Step 5</p>
+          <h2>Reviews after the first interaction</h2>
+          <p class="step-card__desc">
+            After the trial, both sides answer a few questions. These decide
+            whether the match continues and whether the dog earns its badge.
+          </p>
+          <ul class="rules">
+            <li>Was the dog calm?</li>
+            <li>Was the dog easy to handle?</li>
+            <li>Did the senior feel comfortable?</li>
+            <li>Did the owner provide clear instructions?</li>
+            <li>Should this match continue?</li>
+          </ul>
+
+          <div class="badge-callout">
+            <span class="badge-callout__icon" aria-hidden="true">🏅</span>
+            <p style="margin: 0">
+              After a successful trial and positive reviews, the dog earns the
+              <strong>Verified Senior-Friendly Dog</strong> badge.
+            </p>
+          </div>
+        </div>
+
+        <button class="btn btn--primary" type="submit" style="width: 100%; justify-content: center">
+          Submit for review
+        </button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer__bar" style="margin-top: 0; border-top: 0">
+      <p>&copy; 2026 PawPals. Demo project - not a real service.</p>
+      <p><a href="dashboard-owner.html">← Back to profile</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

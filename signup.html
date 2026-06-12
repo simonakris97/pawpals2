@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign up - PawPals</title>
+  <meta name="description" content="Create your PawPals account as a senior, family member, care home, or dog owner." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="index.html">
+        <span class="brand__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <ellipse cx="12" cy="16" rx="4.6" ry="3.8" />
+            <circle cx="6.5" cy="10.5" r="1.9" />
+            <circle cx="10" cy="7.5" r="1.9" />
+            <circle cx="14" cy="7.5" r="1.9" />
+            <circle cx="17.5" cy="10.5" r="1.9" />
+          </svg>
+        </span>
+        <span class="brand__name">PawPals</span>
+      </a>
+      <a class="nav__signin nav__end" href="login.html">Log in</a>
+    </nav>
+  </header>
+
+  <div class="back-bar">
+    <a class="back-link" href="index.html">Back to home</a>
+  </div>
+
+  <main class="auth">
+    <div class="auth__card">
+      <h1 class="auth__title">Create your account</h1>
+      <p class="auth__sub">Join PawPals in a couple of minutes.</p>
+
+      <div class="tabs" role="tablist" aria-label="Account type">
+        <button type="button" class="tab tab--active" data-target="form-senior">
+          Senior / Family / Care Home
+        </button>
+        <button type="button" class="tab" data-target="form-owner">Dog Owner</button>
+      </div>
+
+      <!-- Senior / Family / Care Home -->
+      <form id="form-senior" class="authform" action="dashboard-senior.html">
+        <div class="field">
+          <label for="s-name">Name</label>
+          <input id="s-name" name="name" type="text" required />
+        </div>
+        <div class="field">
+          <label for="s-rel">Age or relation to senior</label>
+          <input id="s-rel" name="age_relation" type="text" placeholder="e.g. 72, or “daughter”" required />
+        </div>
+        <div class="field">
+          <label for="s-loc">Location</label>
+          <input id="s-loc" name="location" type="text" placeholder="City or area" required />
+        </div>
+        <div class="field">
+          <label for="s-activity">Preferred activity</label>
+          <select id="s-activity" name="activity" required>
+            <option value="" disabled selected>Choose one…</option>
+            <option>Walk</option>
+            <option>Visit</option>
+            <option>Sitting</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="s-contact">Contact info</label>
+          <input id="s-contact" name="contact" type="text" placeholder="Email or phone" required />
+        </div>
+        <button class="btn btn--primary" type="submit">Create account</button>
+      </form>
+
+      <!-- Dog Owner -->
+      <form id="form-owner" class="authform is-hidden" action="dashboard-owner.html">
+        <div class="field">
+          <label for="o-name">Name</label>
+          <input id="o-name" name="name" type="text" required />
+        </div>
+        <div class="field">
+          <label for="o-dog">Dog name</label>
+          <input id="o-dog" name="dog_name" type="text" required />
+        </div>
+        <div class="field">
+          <label for="o-breed">Dog size / breed</label>
+          <input id="o-breed" name="dog_breed" type="text" placeholder="e.g. Medium · Golden Retriever" required />
+        </div>
+        <div class="field">
+          <label for="o-temp">Dog temperament</label>
+          <input id="o-temp" name="dog_temperament" type="text" placeholder="e.g. Calm, friendly" required />
+        </div>
+        <div class="field">
+          <label for="o-support">Needed support</label>
+          <select id="o-support" name="support" required>
+            <option value="" disabled selected>Choose one…</option>
+            <option>Walks</option>
+            <option>Visits</option>
+            <option>Sitting</option>
+            <option>Companionship</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="o-contact">Contact info</label>
+          <input id="o-contact" name="contact" type="text" placeholder="Email or phone" required />
+        </div>
+        <button class="btn btn--primary" type="submit">Create account</button>
+      </form>
+
+      <p class="auth__alt">Already have an account? <a href="login.html">Log in</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer__bar" style="margin-top: 0; border-top: 0">
+      <p>&copy; 2026 PawPals. Demo project - not a real service.</p>
+      <p><a href="index.html">← Back to home</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
